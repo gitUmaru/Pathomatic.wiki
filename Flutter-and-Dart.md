@@ -22,4 +22,4 @@ The `Widget build(BuildContext context) {...}` method is simply the location of 
 
 The `precacheImage(AssetImage(...))` loads the image early
 
-# **[Review Flutter Doc Here](https://flutter.dev/docs)**
+**[Flutter Documentation](https://flutter.dev/docs)**
