@@ -6,10 +6,18 @@ Some quick context about how Flutter works, Flutter is Google’s UI toolkit for
 
 > I heard you like widgets, so I put widgets in your widgets
 
-As such, it makes sense to think of the widgets as nodes on a tree, where nested widgets are nodes attached to other nodes (refer to Figure 1. for visuals). This way we can look at stacked widgets in a sensible manner; later on we look at pages or screens in a similar way.
+As such, it makes sense to think of the widgets as nodes on a tree, where nested widgets are nodes attached to other nodes (refer to Figure 1. for visuals). This way one can look at stacked widgets in a sensible manner; later on one looks at pages or screens in a similar way.
 
-![](https://miro.medium.com/max/676/1*z_A9htJmE6THrxZeloVRiw.png)
+<p><img width="75%" height="auto" src="https://itome.team/blog/2019/12/flutter-advent-calendar-day6/build_context_of_text.png"></p>
 
+**Figure 1.** Tree
+
+### main()
+This instantiates the initial application. It has been wrapped in a Phoenix function so that we can restart the app for a new patient.
+
+### MyApp()
 The `class myApp extends StatelessWidget` class inherits from `StatelessWidget` which is a widget that describes part of the user interface by building a constellation of other widgets that describe the user interface more concretely. The building process continues recursively until the description of the user interface is fully concrete.
 
-The `Widget build(BuildContext context) {...}` method is simply the location of the node on the entire graph.
+The `Widget build(BuildContext context) {...}` method is simply the location of the node on the tree. We need to return a Widget, for main it is simply a MaterialApp()
+
+The `precacheImage(AssetImage(...))` loads the image early
