@@ -10,7 +10,7 @@ As such, it makes sense to think of the widgets as nodes on a tree, where nested
 
 <p><img width="75%" height="auto" src="https://itome.team/blog/2019/12/flutter-advent-calendar-day6/build_context_of_text.png"></p>
 
-**Figure 1.** Tree
+**Figure 5.** Tree representation of Flutter widget stack
 
 ### main()
 This instantiates the initial application. It has been wrapped in a Phoenix function so that we can restart the app for a new patient.
