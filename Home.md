@@ -5,7 +5,7 @@
 1. [What is Pathomatic?](#what-is-pathomatic)
 2. [What is Pathomatic for?](#what-is-pathomatic-for)
 3. [What problem does Pathomatic solve?](#what-problem-does-pathomatic-solve)
-4. [What design principles underlie Pathomatic?](#what-design-principles-underlie-pathomatic)
+4. [Further Investigations?](#further-investigations)
 
 # Welcome to the Pathomatic Documentation!
 
