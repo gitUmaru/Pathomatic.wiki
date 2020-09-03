@@ -21,3 +21,5 @@ The `class myApp extends StatelessWidget` class inherits from `StatelessWidget` 
 The `Widget build(BuildContext context) {...}` method is simply the location of the node on the tree. We need to return a Widget, for main it is simply a MaterialApp()
 
 The `precacheImage(AssetImage(...))` loads the image early
+
+# **[Review Flutter Doc Here](https://flutter.dev/docs)**
