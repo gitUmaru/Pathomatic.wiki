@@ -9,3 +9,5 @@ This file initializes the camera and the the `tflite_helper.dart` infers results
 This file classifies and outputs the image classification results back to the `detect_screen.dart` file. Refer to that file for how the model outputs are formatted as well. For the model to run it must be inputted as a bytesList which we do via the image frame.
 
 We also use native Flutter support to sort the inferences from most confident to least confident.
+
+[Original repo for classification code](https://github.com/umair13adil/tensorflow_lite_flutter)
