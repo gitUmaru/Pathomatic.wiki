@@ -5,7 +5,6 @@
     * [Front End](https://github.com/gitUmaru/Pathomatic/wiki/Front-End)
     * [Helpers](https://github.com/gitUmaru/Pathomatic/wiki/Helpers)
     * [Screens](https://github.com/gitUmaru/Pathomatic/wiki/Screens)
-    * [Models](https://github.com/gitUmaru/Pathomatic/wiki/Models)
   * [Machine Learning](https://github.com/gitUmaru/Pathomatic/wiki/Machine-Learning)
   * [Image Stitching](https://github.com/gitUmaru/Pathomatic/wiki/Image-Stitching)
 
