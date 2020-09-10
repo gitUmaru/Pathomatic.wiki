@@ -11,12 +11,19 @@ I highly recommend using a Flutter cookbook for front end and just copying and p
 ### Please note that this file is not being used in the current version of Pathomatic due to versioning conflicts of various APIs
 This is where most of the object detection information gets initialized and redirected to camera.dart. The user simply selects a button and the back end functionality works like so.
 
-|onSelect(model)|
+|Flow|
 |---------------|
+|onSelect(model)|
 |loadModel()|
 |TFlite.loadModel()|
 |load model and labels|
 |goto camera.dart|
 
 # info.dart
-This file contains the user registration and validation portion of the app.  
+This file contains the user registration and validation portion of the app. Much of this is just building visual widgets for the user to interact with.
+
+One key thing about this file are the global TextController, they are declared in the `Back_end/globals.dart` but used a lot in here. Refer to Flutter documentation for specific properties of this object.
+
+
+# welcome.dart
+This file is the intro page when you first start the app, it uses a package called animated_background to generate the dynamic wallpaper. However, the most important part of this file is the alert diaglogue method which can be found at the bottom. This simply alerts the user that a camera is being used. **There is no functionality to the alert**, it simply servers as an informational piece for the user.
