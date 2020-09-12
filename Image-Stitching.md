@@ -6,6 +6,7 @@ I used Microsoft Image Composite Editor (ICE) since it does panoromic stitching 
 
 
 <img width=50% src="https://github.com/gitUmaru/Pathomatic/blob/master/README_images/VOA-718U-001.png?raw=true" />
+
 **Figure 7. Example of digitally reconstruct portion of slide using ICE
 
 Additionally, I had an email event listener that would trigger the python script on receipt of an email. It uses simple network protocols like IMAP4 so it should also not be too hard to recreate. 
