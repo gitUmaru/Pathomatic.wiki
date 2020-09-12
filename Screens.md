@@ -10,4 +10,6 @@ The build widget is just as standard as the other widgets we made for each page.
 
 <img src="https://github.com/gitUmaru/Pathomatic/blob/master/README_images/detect.PNG?raw=true" width=75% />
 
+**Figure 6. Screenshot of image detection page from application
+
 [Original repo for classification code](https://github.com/umair13adil/tensorflow_lite_flutter)
